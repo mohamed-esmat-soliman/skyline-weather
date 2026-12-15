@@ -1,0 +1,8 @@
+# Nothing to build here — this file keeps editor and OS junk out of the repo.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+node_modules/
